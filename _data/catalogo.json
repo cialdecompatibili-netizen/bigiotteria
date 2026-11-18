@@ -2,33 +2,344 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Esempio",
-      "id": "esempio",
-      "icona": "🛍️",
+      "nome": "Orecchini",
+      "id": "orecchini",
+      "descrizione": "Perle, cerchi e pendenti leggeri per ogni giorno.",
       "tr": {
         "en": {
-          "nome": "Example"
+          "nome": "Earrings",
+          "descrizione": "Pearls, hoops and light drops for every day."
+        }
+      }
+    },
+    {
+      "nome": "Collane",
+      "id": "collane",
+      "descrizione": "Girocolli, perle e ciondoli di tendenza.",
+      "tr": {
+        "en": {
+          "nome": "Necklaces",
+          "descrizione": "Chokers, pearls and trendy pendants."
+        }
+      }
+    },
+    {
+      "nome": "Bracciali",
+      "id": "bracciali",
+      "descrizione": "Bracciali con perline, rigidi e con charm.",
+      "tr": {
+        "en": {
+          "nome": "Bracelets",
+          "descrizione": "Beaded, bangle and charm bracelets."
+        }
+      }
+    },
+    {
+      "nome": "Anelli",
+      "id": "anelli",
+      "descrizione": "Anelli regolabili, con fiori e pietre colorate.",
+      "tr": {
+        "en": {
+          "nome": "Rings",
+          "descrizione": "Adjustable rings with flowers and colourful stones."
+        }
+      }
+    },
+    {
+      "nome": "Accessori per capelli",
+      "id": "capelli",
+      "descrizione": "Fermagli, cerchietti e mollette.",
+      "tr": {
+        "en": {
+          "nome": "Hair accessories",
+          "descrizione": "Clips, headbands and hair pins."
         }
       }
     }
   ],
   "prodotti": [
     {
-      "tipo": "digitale",
-      "id": "prodotto-esempio",
-      "nome": "Prodotto di esempio",
-      "categoria": "esempio",
-      "prezzo_centesimi": 1000,
-      "descrizione": "Descrizione breve del prodotto di esempio.",
-      "descrizione_completa": "Descrizione completa del prodotto.\nOgni riga diventa un paragrafo.",
-      "immagine": "",
-      "icona": "🛍️",
+      "tipo": "fisico",
+      "id": "orecchini-perla",
+      "nome": "Orecchini Perla",
+      "categoria": "orecchini",
+      "prezzo_centesimi": 79000,
+      "descrizione": "Orecchini con perla sintetica, leggeri ed eleganti.",
+      "descrizione_completa": "Orecchini con perla sintetica, leggeri ed eleganti.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/orecchini-perla.webp",
+      "icona": "",
       "visibile": true,
       "tr": {
         "en": {
-          "nome": "Example product",
-          "descrizione": "Short description of the example product.",
-          "descrizione_completa": "Full description of the product.\nEach line becomes a paragraph."
+          "nome": "Pearl Earrings",
+          "descrizione": "Earrings with a synthetic pearl, light and elegant.",
+          "descrizione_completa": "Earrings with a synthetic pearl, light and elegant.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "orecchini-cerchio-resina",
+      "nome": "Orecchini Cerchio in Resina",
+      "categoria": "orecchini",
+      "prezzo_centesimi": 69000,
+      "descrizione": "Cerchi in resina colorata, leggerissimi.",
+      "descrizione_completa": "Cerchi in resina colorata, leggerissimi.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/orecchini-cerchio-resina.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Resin Hoop Earrings",
+          "descrizione": "Coloured resin hoops, very light.",
+          "descrizione_completa": "Coloured resin hoops, very light.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "orecchini-cristallo",
+      "nome": "Orecchini Pendenti Cristallo",
+      "categoria": "orecchini",
+      "prezzo_centesimi": 99000,
+      "descrizione": "Pendenti con cristallo di vetro sfaccettato.",
+      "descrizione_completa": "Pendenti con cristallo di vetro sfaccettato.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/orecchini-cristallo.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Crystal Drop Earrings",
+          "descrizione": "Drop earrings with a faceted glass crystal.",
+          "descrizione_completa": "Drop earrings with a faceted glass crystal.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "collana-perle",
+      "nome": "Collana Perle Sintetiche",
+      "categoria": "collane",
+      "prezzo_centesimi": 129000,
+      "descrizione": "Collana a filo con perle sintetiche e chiusura a moschettone.",
+      "descrizione_completa": "Collana a filo con perle sintetiche e chiusura a moschettone.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/collana-perle.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Synthetic Pearl Necklace",
+          "descrizione": "Strand necklace with synthetic pearls and a clasp.",
+          "descrizione_completa": "Strand necklace with synthetic pearls and a clasp.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "collana-cuore",
+      "nome": "Collana Cuore in Resina",
+      "categoria": "collane",
+      "prezzo_centesimi": 99000,
+      "descrizione": "Ciondolo a cuore in resina su catenina regolabile.",
+      "descrizione_completa": "Ciondolo a cuore in resina su catenina regolabile.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/collana-cuore.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Resin Heart Necklace",
+          "descrizione": "Resin heart pendant on an adjustable chain.",
+          "descrizione_completa": "Resin heart pendant on an adjustable chain.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "girocollo-cordoncino",
+      "nome": "Girocollo con Cordoncino",
+      "categoria": "collane",
+      "prezzo_centesimi": 89000,
+      "descrizione": "Girocollo in cordoncino regolabile con piccolo ciondolo.",
+      "descrizione_completa": "Girocollo in cordoncino regolabile con piccolo ciondolo.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/girocollo-cordoncino.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Cord Choker",
+          "descrizione": "Adjustable cord choker with a small pendant.",
+          "descrizione_completa": "Adjustable cord choker with a small pendant.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "bracciale-perline",
+      "nome": "Bracciale Perline Elastico",
+      "categoria": "bracciali",
+      "prezzo_centesimi": 69000,
+      "descrizione": "Bracciale elastico con perline colorate, facile da indossare.",
+      "descrizione_completa": "Bracciale elastico con perline colorate, facile da indossare.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/bracciale-perline.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Beaded Stretch Bracelet",
+          "descrizione": "Stretch bracelet with coloured beads, easy to wear.",
+          "descrizione_completa": "Stretch bracelet with coloured beads, easy to wear.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "bracciale-smaltato",
+      "nome": "Bracciale Rigido Smaltato",
+      "categoria": "bracciali",
+      "prezzo_centesimi": 99000,
+      "descrizione": "Bracciale rigido con finitura smaltata colorata.",
+      "descrizione_completa": "Bracciale rigido con finitura smaltata colorata.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/bracciale-smaltato.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Enamel Bangle",
+          "descrizione": "Rigid bangle with a coloured enamel finish.",
+          "descrizione_completa": "Rigid bangle with a coloured enamel finish.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "bracciale-charm",
+      "nome": "Bracciale con Charm",
+      "categoria": "bracciali",
+      "prezzo_centesimi": 119000,
+      "descrizione": "Bracciale a catena con piccoli charm da personalizzare.",
+      "descrizione_completa": "Bracciale a catena con piccoli charm da personalizzare.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/bracciale-charm.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Charm Bracelet",
+          "descrizione": "Chain bracelet with small charms to personalise.",
+          "descrizione_completa": "Chain bracelet with small charms to personalise.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "anello-fiore",
+      "nome": "Anello Fiore in Resina",
+      "categoria": "anelli",
+      "prezzo_centesimi": 59000,
+      "descrizione": "Anello regolabile con fiore in resina.",
+      "descrizione_completa": "Anello regolabile con fiore in resina.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/anello-fiore.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Resin Flower Ring",
+          "descrizione": "Adjustable ring with a resin flower.",
+          "descrizione_completa": "Adjustable ring with a resin flower.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "anello-pietra",
+      "nome": "Anello Pietra Acrilica",
+      "categoria": "anelli",
+      "prezzo_centesimi": 69000,
+      "descrizione": "Anello regolabile con pietra acrilica colorata.",
+      "descrizione_completa": "Anello regolabile con pietra acrilica colorata.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/anello-pietra.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Acrylic Stone Ring",
+          "descrizione": "Adjustable ring with a coloured acrylic stone.",
+          "descrizione_completa": "Adjustable ring with a coloured acrylic stone.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "set-anelli",
+      "nome": "Set 3 Anelli Sottili",
+      "categoria": "anelli",
+      "prezzo_centesimi": 99000,
+      "descrizione": "Tre anelli sottili regolabili da abbinare o sovrapporre.",
+      "descrizione_completa": "Tre anelli sottili regolabili da abbinare o sovrapporre.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/set-anelli.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Set of 3 Thin Rings",
+          "descrizione": "Three thin adjustable rings to mix or stack.",
+          "descrizione_completa": "Three thin adjustable rings to mix or stack.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fermaglio-perle",
+      "nome": "Fermaglio con Perle",
+      "categoria": "capelli",
+      "prezzo_centesimi": 69000,
+      "descrizione": "Fermaglio per capelli decorato con perle sintetiche.",
+      "descrizione_completa": "Fermaglio per capelli decorato con perle sintetiche.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/fermaglio-perle.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pearl Hair Clip",
+          "descrizione": "Hair clip decorated with synthetic pearls.",
+          "descrizione_completa": "Hair clip decorated with synthetic pearls.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "cerchietto-tessuto",
+      "nome": "Cerchietto in Tessuto",
+      "categoria": "capelli",
+      "prezzo_centesimi": 89000,
+      "descrizione": "Cerchietto imbottito in tessuto, comodo tutto il giorno.",
+      "descrizione_completa": "Cerchietto imbottito in tessuto, comodo tutto il giorno.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/cerchietto-tessuto.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fabric Headband",
+          "descrizione": "Padded fabric headband, comfortable all day.",
+          "descrizione_completa": "Padded fabric headband, comfortable all day.\nFashion jewellery, no precious metals."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "set-mollette",
+      "nome": "Set Mollette Colorate",
+      "categoria": "capelli",
+      "prezzo_centesimi": 59000,
+      "descrizione": "Set di mollette colorate per capelli, quattro pezzi.",
+      "descrizione_completa": "Set di mollette colorate per capelli, quattro pezzi.\nBigiotteria fashion, senza metalli preziosi.",
+      "immagine": "assets/images/prodotti/set-mollette.webp",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Coloured Hair Pins Set",
+          "descrizione": "Set of four coloured hair pins.",
+          "descrizione_completa": "Set of four coloured hair pins.\nFashion jewellery, no precious metals."
         }
       }
     }

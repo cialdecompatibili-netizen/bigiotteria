@@ -1,0 +1,21 @@
+{
+ "template": "Fotografia di prodotto professionale e-commerce: {nome}, {aspetto}. Sfondo neutro chiaro sfumato, luce morbida da studio, alta definizione, nessun testo, nessuna scritta, nessun logo, nessuna persona",
+ "default": "",
+ "aspetti": {
+  "orecchini-perla": "paio di orecchini con perla bianca sintetica su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "orecchini-cerchio-resina": "paio di orecchini a cerchio in resina colorata su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "orecchini-cristallo": "paio di orecchini pendenti con cristallo di vetro trasparente su fondo neutro, fotografia di prodotto, luce morbida",
+  "collana-perle": "collana di perle sintetiche bianche adagiata su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "collana-cuore": "collana con ciondolo a cuore in resina rosa su fondo neutro, fotografia di prodotto, luce morbida",
+  "girocollo-cordoncino": "girocollo di cordoncino nero con piccolo ciondolo su fondo neutro, fotografia di prodotto, luce morbida",
+  "bracciale-perline": "bracciale elastico di perline colorate su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "bracciale-smaltato": "bracciale rigido smaltato colorato su fondo neutro, fotografia di prodotto, luce morbida",
+  "bracciale-charm": "bracciale a catena con piccoli charm colorati su fondo neutro, fotografia di prodotto, luce morbida",
+  "anello-fiore": "anello con fiore di resina colorata su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "anello-pietra": "anello con grande pietra acrilica colorata su fondo neutro, fotografia di prodotto, luce morbida",
+  "set-anelli": "set di tre anelli sottili impilati su fondo neutro chiaro, fotografia di prodotto, luce morbida",
+  "fermaglio-perle": "fermaglio per capelli decorato con perle sintetiche su fondo neutro, fotografia di prodotto, luce morbida",
+  "cerchietto-tessuto": "cerchietto imbottito in tessuto colorato su fondo neutro, fotografia di prodotto, luce morbida",
+  "set-mollette": "set di quattro mollette per capelli colorate su fondo neutro, fotografia di prodotto, luce morbida"
+ }
+}

@@ -1,14 +1,14 @@
 [
   {
     "id": "chi",
-    "nome": "About us",
+    "nome": "Chi siamo",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Title of the introduction</h2><p class=\"gc-lead\">Who you are, what you do and for whom.</p><p>One more paragraph about how you work.</p></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec\" id=\"chi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">About us</p><h2 class=\"gc-h2\">Trendy, simple fashion jewellery</h2><p class=\"gc-lead\">We sell fashion jewellery: earrings, necklaces, bracelets, rings and hair accessories.</p><p>We use materials such as resin, synthetic pearls, glass and fabric. We only sell fashion jewellery: no precious metals.</p></div></section></div>"
   },
   {
     "id": "principi",
-    "nome": "Principles",
+    "nome": "Principi",
     "enabled": true,
-    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><h2 class=\"gc-h2\">How we behave</h2><div class=\"gc-plat\"><div class=\"gc-pl\"><span class=\"n\">1</span><b>First principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">2</span><b>Second principle</b><p>Short description.</p></div><div class=\"gc-pl\"><span class=\"n\">3</span><b>Third principle</b><p>Short description.</p></div></div></div></section></div>"
+    "html": "<div class=\"gc\"><section class=\"gc-sec gc-soft\" id=\"principi\"><div class=\"gc-wrap\"><p class=\"gc-eyebrow\">How we work</p><h2 class=\"gc-h2\">Three principles</h2><div class=\"gc-plat ent-4\"><div class=\"gc-pl ent-pl\"><b>Clear prices</b><ul><li>Accessories from 5.90 euros</li></ul></div><div class=\"gc-pl ent-pl\"><b>Simple choice</b><ul><li>Five categories of accessories</li></ul></div><div class=\"gc-pl ent-pl\"><b>Fashion jewellery only</b><ul><li>No precious metals</li></ul></div></div></div></section></div>"
   }
 ]
